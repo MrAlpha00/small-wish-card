@@ -1,0 +1,141 @@
+Create a beautiful interactive **Birthday Surprise Website** for my girlfriend.
+
+The website should feel like a **romantic digital love letter** and work perfectly on both **mobile and desktop**.
+
+Theme:
+
+* Soft **light pink background**
+* romantic modern UI
+* smooth trendy animations
+* glassmorphism / floating card style
+* heart particles animation
+* cute fonts like Poppins / Dancing Script
+
+Main Goal:
+This website should feel like a **story of our memories together**, ending with a **special birthday message and a romantic question interaction**.
+
+Pages / Sections:
+
+1. Landing Screen (First Impression)
+
+* Full screen intro
+* Floating hearts animation
+* Text typing animation:
+  "Today is a very special day..."
+  "Because the most beautiful person in my life was born."
+* Button:
+  "Open Your Birthday Surprise ❤️"
+
+2. Birthday Wish Section
+   Show animated card with message like:
+
+"Happy Birthday My Love 🎂
+You are not just my girlfriend,
+You are my happiness, my peace, and my favorite notification."
+
+Add soft sparkle animation.
+
+3. Memory Timeline
+   Create a timeline or slider showing memories:
+
+* photos of us
+* short captions like
+  "The day we first met"
+  "Our first photo together"
+  "The moment I realized I love you"
+
+Each photo card should have:
+
+* hover animation
+* soft glow
+* small heart reaction animation
+
+4. Love Letters Section
+   Create **3–5 animated letter envelopes**.
+   When user clicks envelope:
+   it opens with a romantic message inside.
+
+Example letters:
+
+* "Why I Love You"
+* "Things I Admire About You"
+* "My Favorite Memories With You"
+* "What You Mean To Me"
+
+Use cute open-envelope animation.
+
+5. Interactive Question Section (Trendy)
+   Add a playful interaction:
+
+Question:
+"Will you always stay with me?"
+
+Buttons:
+YES ❤️
+NO 😈
+
+Behavior:
+If user tries to click NO:
+
+* the button moves away
+* or shrinks
+* or teleports randomly
+
+YES button becomes bigger each time.
+
+If YES is clicked:
+Confetti + hearts explosion animation
+Show message:
+
+"Best decision ever ❤️"
+
+6. Music Player
+   Add optional romantic background music with toggle button.
+
+7. Final Surprise Section
+   Big glowing birthday message:
+
+"Happy Birthday My Love ❤️
+You are the best thing that ever happened to me."
+
+Add animated text effects.
+
+Below it show:
+
+"Every line of code here was written with love just for you."
+
+8. Secret Final Message
+   Add hidden button or Easter egg.
+
+When clicked show:
+
+"I promise to keep making memories with you forever."
+
+Visual Design:
+
+* light pink gradient background
+* floating hearts
+* glass cards
+* modern smooth transitions
+* cute romantic emojis
+
+Extra Creative Features:
+
+* heart cursor effect
+* floating particles
+* love counter ("Days since I met you")
+* photo lightbox viewer
+* smooth scroll animations
+* romantic quotes appearing randomly
+
+Technology:
+Use:
+
+* React + Vite
+* TailwindCSS
+* Framer Motion for animations
+* responsive mobile-first design
+
+Make the site look like a **modern romantic digital gift**.
+
+Ensure it feels magical, emotional, and impressive.
