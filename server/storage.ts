@@ -1,38 +1,31 @@
-import { type User, type InsertUser } from "@shared/schema";
-import { randomUUID } from "crypto";
-
-// modify the interface with any CRUD methods
-// you might need
+import { db } from "./db";
+import { memories, letters, type Memory, type InsertMemory, type Letter, type InsertLetter } from "@shared/schema";
 
 export interface IStorage {
-  getUser(id: string): Promise<User | undefined>;
-  getUserByUsername(username: string): Promise<User | undefined>;
-  createUser(user: InsertUser): Promise<User>;
+  getMemories(): Promise<Memory[]>;
+  getLetters(): Promise<Letter[]>;
+  createMemory(memory: InsertMemory): Promise<Memory>;
+  createLetter(letter: InsertLetter): Promise<Letter>;
 }
 
-export class MemStorage implements IStorage {
-  private users: Map<string, User>;
-
-  constructor() {
-    this.users = new Map();
+export class DatabaseStorage implements IStorage {
+  async getMemories(): Promise<Memory[]> {
+    return await db.select().from(memories);
   }
-
-  async getUser(id: string): Promise<User | undefined> {
-    return this.users.get(id);
+  
+  async getLetters(): Promise<Letter[]> {
+    return await db.select().from(letters);
   }
-
-  async getUserByUsername(username: string): Promise<User | undefined> {
-    return Array.from(this.users.values()).find(
-      (user) => user.username === username,
-    );
+  
+  async createMemory(memory: InsertMemory): Promise<Memory> {
+    const [inserted] = await db.insert(memories).values(memory).returning();
+    return inserted;
   }
-
-  async createUser(insertUser: InsertUser): Promise<User> {
-    const id = randomUUID();
-    const user: User = { ...insertUser, id };
-    this.users.set(id, user);
-    return user;
+  
+  async createLetter(letter: InsertLetter): Promise<Letter> {
+    const [inserted] = await db.insert(letters).values(letter).returning();
+    return inserted;
   }
 }
 
-export const storage = new MemStorage();
+export const storage = new DatabaseStorage();
